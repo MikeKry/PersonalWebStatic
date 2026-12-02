@@ -19,7 +19,7 @@
         if (s ? s === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.classList.add('dark');
       } catch (e) {}
     </script>
-    <script type="module" crossorigin src="/assets/index-DewiJjAu.js"></script>
+    <script type="module" crossorigin src="/assets/index-Cg79gAOa.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-u-Zj0i4B.css">
   </head>
 
@@ -124,7 +124,7 @@
 <p>So the &quot;skills, not one huge <code>CLAUDE.md</code>&quot; advice doesn&#39;t rest on getting the same result. It rests on the lower cost per bug found, and on skills not falling for a single decoy.</p>
 <h3 id="what-this-means"><a class="anchor" href="#what-this-means" aria-hidden="true" tabindex="-1">#</a>What this means</h3>
 <p>In this setup, skills don&#39;t go as deep. The agent loads the instructions, then goes through the code less thoroughly. It found 13% of the medium bugs, while the huge <code>CLAUDE.md</code> and subagents each found 33%.</p>
-<p>Skills fit when you want expert knowledge cheaply and without false alarms. When you need to go deep, split the work between subagents, each with the instructions for one area.</p>
+<p>Skills fit when you want expert knowledge cheaply: of all the modes with expert instructions, they had the lowest cost per bug found and didn&#39;t fall for a single decoy. When you need to find more, with fewer false alarms, split the work between subagents, each with the instructions for one area.</p>
 <h2 id="sources"><a class="anchor" href="#sources" aria-hidden="true" tabindex="-1">#</a>Sources</h2>
 <ul>
 <li><a href="/en/blog/subagenti-vs-agentni-tymy/">Agents, subagents, agent teams: do they pay off on an ordinary machine?</a> (previous article)</li>

@@ -405,7 +405,7 @@ Doporučení „skills, ne obří \`CLAUDE.md\`“ tedy nestojí na stejném vý
 
 V tomhle nastavení jdou skills méně do hloubky. Agent si instrukce načte, ale kód pak prochází méně důkladně. Ze středně těžkých chyb našel 13 %, obří \`CLAUDE.md\` 33 % a subagenti také 33 %.
 
-Skills se hodí, když chcete odborné znalosti levně a bez falešných poplachů. Když potřebujete jít do hloubky, rozdělte práci mezi subagenty, každého s instrukcemi jedné oblasti.
+Skills se hodí, když chcete odborné znalosti levně: ze všech režimů s odbornými instrukcemi měly nejnižší cenu za nalezenou chybu a nenaletěly na žádnou past. Když potřebujete najít víc a s méně falešnými poplachy, rozdělte práci mezi subagenty, každého s instrukcemi jedné oblasti.
 
 ## Zdroje
 
@@ -996,7 +996,7 @@ So the "skills, not one huge \`CLAUDE.md\`" advice doesn't rest on getting the s
 
 In this setup, skills don't go as deep. The agent loads the instructions, then goes through the code less thoroughly. It found 13% of the medium bugs, while the huge \`CLAUDE.md\` and subagents each found 33%.
 
-Skills fit when you want expert knowledge cheaply and without false alarms. When you need to go deep, split the work between subagents, each with the instructions for one area.
+Skills fit when you want expert knowledge cheaply: of all the modes with expert instructions, they had the lowest cost per bug found and didn't fall for a single decoy. When you need to find more, with fewer false alarms, split the work between subagents, each with the instructions for one area.
 
 ## Sources
 
