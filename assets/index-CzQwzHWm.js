@@ -220,7 +220,15 @@ Do kódu jsem zasadil chyby, o kterých agenti nevěděli:
 - **4 historické chyby**: skutečné opravy z historie OrchardCore, které jsem vrátil zpět.
 - **9 pastí**: kód, který vypadá jako chyba, ale je správně.
 
-Každý režim běžel třikrát, celkem 15 běhů. Všude stejný model, Claude Sonnet.
+Každý režim běžel třikrát, celkem 15 běhů. Všechny běhy jely na mém osobním notebooku, jeden po druhém:
+
+> **Testovací stroj**
+>
+> - **Notebook:** Dell XPS 15 9500
+> - **Procesor:** Intel Core i7-10750H, 6 jader / 12 vláken, 2,6 GHz
+> - **Paměť:** 16 GB RAM
+> - **Systém:** Windows 11, bez Dockeru
+> - **Model:** Claude Sonnet ve všech režimech
 
 Pravidla hodnocení jsem zapsal a commitnul do gitu před prvním ostrým během. Každou pozdější změnu jsem zapsal s datem a důvodem.
 
@@ -777,7 +785,15 @@ I planted bugs the agents didn't know about:
 - **4 historical bugs**: real fixes from OrchardCore's history, reverted.
 - **9 decoys**: code that looks like a bug but is correct.
 
-Each mode ran three times, 15 runs in total. Same model everywhere: Claude Sonnet.
+Each mode ran three times, 15 runs in total. All runs ran on my personal laptop, one after another:
+
+> **Test machine**
+>
+> - **Laptop:** Dell XPS 15 9500
+> - **CPU:** Intel Core i7-10750H, 6 cores / 12 threads, 2.6 GHz
+> - **Memory:** 16 GB RAM
+> - **OS:** Windows 11, no Docker
+> - **Model:** Claude Sonnet in every mode
 
 I wrote the scoring rules and committed them to git before the first real run. Every later change was recorded with its date and reason.
 
