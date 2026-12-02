@@ -22,8 +22,8 @@
         "AI agenti",
         "Benchmark"
       ],
-      "readingMinutes": 11,
-      "words": 1899,
+      "readingMinutes": 12,
+      "words": 2142,
       "outline": [
         "Úloha a pět režimů",
         "Jak jsem měřil",
@@ -36,6 +36,7 @@
         "Kdy se vyplatí subagenti a agentní tým",
         "Limity měření",
         "Závěr",
+        "Dodatek: proč skills vycházejí hůř",
         "Zdroje"
       ],
       "sources": [
@@ -57,7 +58,9 @@
         "Při analýze se agentní tým nezasekl ani jednou, na rozdíl od implementace v minulém benchmarku.",
         "Těžké chyby nenašel žádný režim (0 %), chyby kvality kódu skoro žádný.",
         "Bezpečnost: nejlepší režim našel 53 % zasazených bezpečnostních chyb, těžkou nikdo; ze dvou skutečných historických bezpečnostních chyb byla odhalena jedna v 1 z 15 běhů. AI review nenahradí bezpečnostní kontrolu člověkem.",
-        "Slepý soudce (Claude Opus) byl přísnější než lidská kontrola: nesouhlas 2 ze 17 rozhodnutí o nalezení."
+        "Slepý soudce (Claude Opus) byl přísnější než lidská kontrola: nesouhlas 2 ze 17 rozhodnutí o nalezení.",
+        "Skills byly levnější hlavně proto, že udělaly méně práce (17 nálezů na běh proti 44 u obřího CLAUDE.md). Cena za nalezenou chybu: skills $0,24, subagenti $0,25, obří CLAUDE.md $0,37, agentní tým $0,52.",
+        "V tomto nastavení jdou skills méně do hloubky: ze středně těžkých chyb našly 13 %, obří CLAUDE.md i subagenti 33 %."
       ],
       "claims": [
         {
@@ -78,6 +81,10 @@
         },
         {
           "text": "Žádný z pěti režimů nenašel žádnou z pěti těžkých zasazených chyb.",
+          "source": "vlastní měření"
+        },
+        {
+          "text": "Cena za nalezenou chybu: skills 0,24 dolaru, subagenti 0,25 dolaru, obří CLAUDE.md 0,37 dolaru.",
           "source": "vlastní měření"
         }
       ],
@@ -100,8 +107,8 @@
         "AI agents",
         "Benchmark"
       ],
-      "readingMinutes": 12,
-      "words": 2113,
+      "readingMinutes": 13,
+      "words": 2384,
       "outline": [
         "The task and five modes",
         "How I measured",
@@ -114,6 +121,7 @@
         "When subagents and agent teams pay off",
         "Limits of the measurement",
         "Conclusion",
+        "Appendix: why skills come out worse",
         "Sources"
       ],
       "sources": [
@@ -135,7 +143,9 @@
         "On analysis the agent team never got stuck, unlike on implementation in the previous benchmark.",
         "No mode found any hard bug (0%), and almost none found code-quality bugs.",
         "Security: the best mode found 53% of the seeded security bugs and nobody found the hard one; of two real historical security bugs, one was caught in 1 of 15 runs. An AI review doesn't replace a human security review.",
-        "The blind judge (Claude Opus) was stricter than the human check: disagreement on 2 of 17 found decisions."
+        "The blind judge (Claude Opus) was stricter than the human check: disagreement on 2 of 17 found decisions.",
+        "Skills were cheaper mainly because they did less work (17 findings per run vs. 44 for the huge CLAUDE.md). Cost per bug found: skills $0.24, subagents $0.25, huge CLAUDE.md $0.37, agent team $0.52.",
+        "In this setup skills go less deep: they found 13% of the medium bugs, the huge CLAUDE.md and subagents 33% each."
       ],
       "claims": [
         {
@@ -156,6 +166,10 @@
         },
         {
           "text": "None of the five modes found any of the five hard seeded bugs.",
+          "source": "own measurement"
+        },
+        {
+          "text": "Cost per bug found: skills $0.24, subagents $0.25, huge CLAUDE.md $0.37.",
           "source": "own measurement"
         }
       ],
